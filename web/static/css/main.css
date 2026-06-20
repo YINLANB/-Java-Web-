@@ -1,0 +1,44 @@
+table {
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    top: 50%;
+    left: 50%;
+    margin-top: -300px;
+    margin-left: -300px;
+    /*以上定位整个矩形*/
+    border-radius: 50px;
+    background-color: whitesmoke;
+    text-align: center;
+    padding: 10px 20px;
+    box-sizing: border-box;
+}
+
+div {
+    margin-top: 30px;
+    margin-bottom: 10px;
+    font-size: 40px;
+    font-weight: 500;
+}
+
+select {
+    border-radius: 10px;
+    font-size: 30px;
+    color: #429193;
+}
+
+td {
+    font-size: 30px;
+}
+
+input {
+    width: 150px;
+    height: 70px;
+    border: none;
+    border-bottom: 1px solid silver;
+    border-radius: 32px;
+    background-color: #59c2c5;
+    font-size: 40px;
+    font-weight: 600;
+    color: white;
+}

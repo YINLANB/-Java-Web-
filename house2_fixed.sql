@@ -1,0 +1,94 @@
+-- House2 数据库初始化脚本（修复版）
+
+CREATE DATABASE IF NOT EXISTS house2 DEFAULT CHARACTER SET utf8 COLLATE utf8_bin;
+
+USE house2;
+
+-- 2023年9月数据表
+DROP TABLE IF EXISTS `2023_9`;
+CREATE TABLE `2023_9` (
+  `id` int NOT NULL AUTO_INCREMENT,
+  `rent` double NOT NULL,
+  `waterFee` double NOT NULL,
+  `powerFee` double NOT NULL,
+  PRIMARY KEY (`id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb3 COLLATE=utf8_bin;
+
+INSERT INTO `2023_9` VALUES
+(1,100,20,30),
+(2,110,20,30),
+(3,120,20,30),
+(4,130,20,30),
+(5,120.5,20,35.6);
+
+-- 2023年10月数据表
+DROP TABLE IF EXISTS `2023_10`;
+CREATE TABLE `2023_10` (
+  `id` int NOT NULL AUTO_INCREMENT,
+  `rent` double NOT NULL,
+  `waterFee` double NOT NULL,
+  `powerFee` double NOT NULL,
+  PRIMARY KEY (`id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb3 COLLATE=utf8_bin;
+
+INSERT INTO `2023_10` VALUES
+(1,100,20,30),
+(2,110,20,30),
+(3,120,20,30),
+(4,130,20,30),
+(5,120.5,20,35.6);
+
+-- 2023年11月数据表
+DROP TABLE IF EXISTS `2023_11`;
+CREATE TABLE `2023_11` (
+  `id` int NOT NULL AUTO_INCREMENT,
+  `rent` double NOT NULL,
+  `waterFee` double NOT NULL,
+  `powerFee` double NOT NULL,
+  PRIMARY KEY (`id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb3 COLLATE=utf8_bin;
+
+INSERT INTO `2023_11` VALUES
+(1,100,20,30),
+(2,110,20,30),
+(3,120,20,30),
+(4,130,20,30),
+(5,120.5,20,35.6);
+
+-- 2023年12月数据表
+DROP TABLE IF EXISTS `2023_12`;
+CREATE TABLE `2023_12` (
+  `id` int NOT NULL AUTO_INCREMENT,
+  `rent` double NOT NULL,
+  `waterFee` double NOT NULL,
+  `powerFee` double NOT NULL,
+  PRIMARY KEY (`id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb3 COLLATE=utf8_bin;
+
+INSERT INTO `2023_12` VALUES
+(1,200,20,30),
+(2,210,20,30),
+(3,220,20,30),
+(4,230,20,30);
+
+-- 2024年1月数据表
+DROP TABLE IF EXISTS `2024_1`;
+CREATE TABLE `2024_1` (
+  `id` int NOT NULL AUTO_INCREMENT,
+  PRIMARY KEY (`id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb3 COLLATE=utf8_bin;
+
+INSERT INTO `2024_1` VALUES (1),(2),(3),(4),(5),(6);
+
+-- 用户表
+DROP TABLE IF EXISTS `user`;
+CREATE TABLE `user` (
+  `id` int NOT NULL AUTO_INCREMENT,
+  `username` varchar(10) COLLATE utf8_bin NOT NULL,
+  `pwd` varchar(20) COLLATE utf8_bin NOT NULL,
+  PRIMARY KEY (`id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb3 COLLATE=utf8_bin;
+
+INSERT INTO `user` VALUES
+(1,'eddie','eddie'),
+(2,'root','root');

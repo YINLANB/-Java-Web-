@@ -1,0 +1,12 @@
+body {
+    background: url('/house2/static/image/wallpaper.jpg') no-repeat;
+    background-size: cover; /*设置显示尺寸   cover（完美覆盖） | contain（可能出现背景颜色）*/
+    background-attachment: fixed; /*设置背景图像滚动 fixed不滚动*/
+}
+
+
+.btn:hover { /*按钮悬停时候的颜色*/
+    background-color: #59c2a0;
+}
+
+

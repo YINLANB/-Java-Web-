@@ -1,0 +1,52 @@
+form { /*整个矩形*/
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    top: 50%;
+    left: 50%;
+    margin-top: -300px;
+    margin-left: -300px;
+    /*以上定位整个矩形*/
+    border-radius: 50px; /*圆角曲率*/
+    background-color: whitesmoke; /*背景颜色*/
+    text-align: center; /*文本对齐*/
+    padding: 5px 40px; /*更美观，元素之间有合适的间隙*/
+    box-sizing: border-box; /*元素在父元素的框架下更美*/
+}
+
+div { /*标题*/
+    margin-top: 10px; /*login字样，距离大矩形顶部边框距离*/
+    font-size: 75px;
+    font-weight: 600;
+}
+
+.input { /*用户名和密码的输入框*/
+    width: 94%; /*留点间隙好看*/
+    height: 70px;
+    margin-top: 25px; /*定位*/
+    border: none; /*没有外边框*/
+    outline: none; /*没有选定框*/
+    border-bottom: 2px solid silver;
+    background-color: whitesmoke;
+    font-size: 35px;
+}
+
+.btn { /*按钮*/
+    width: 45%;
+    height: 76px;
+    border: none;
+    border-bottom: 2px solid silver; /*底部立体细线*/
+    border-radius: 50px; /*圆角*/
+    background-color: #59c2c5;
+    font-size: 50px;
+    font-weight: 600;
+    color: white;
+    margin-top: 25px;
+}
+
+#error { /*错误提示语*/
+    font-size: 30px;
+    font-weight: 600;
+    color: #ff4c15;
+    text-align: center; /*字体 颜色 居中*/
+}
